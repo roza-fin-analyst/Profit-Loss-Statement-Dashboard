@@ -1,0 +1,641 @@
+Region,Zone,Location Code,Location,Beat Type,DB Code,DB Name,SR Code,SR Name,Outlet Code,Outlet Name,Channel,Area
+North,North-Z1,LOC00001,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00001,Store 00001,Wholesale,North-Z1-A1
+North,North-Z1,LOC00002,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00002,Store 00002,General Trade,North-Z1-A1
+North,North-Z1,LOC00003,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00003,Store 00003,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00004,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00004,Store 00004,Wholesale,North-Z1-A1
+North,North-Z1,LOC00005,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00005,Store 00005,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00006,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00006,Store 00006,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00007,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00007,Store 00007,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00008,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00008,Store 00008,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00009,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00009,Store 00009,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00010,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00010,Store 00010,General Trade,North-Z1-A1
+North,North-Z1,LOC00011,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00011,Store 00011,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00012,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00012,Store 00012,General Trade,North-Z1-A1
+North,North-Z1,LOC00013,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00013,Store 00013,General Trade,North-Z1-A1
+North,North-Z1,LOC00014,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00014,Store 00014,Wholesale,North-Z1-A1
+North,North-Z1,LOC00015,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00015,Store 00015,Wholesale,North-Z1-A1
+North,North-Z1,LOC00016,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00016,Store 00016,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00017,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00017,Store 00017,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00018,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00018,Store 00018,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00019,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00019,Store 00019,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00020,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00020,Store 00020,General Trade,North-Z1-A1
+North,North-Z1,LOC00021,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00021,Store 00021,General Trade,North-Z1-A1
+North,North-Z1,LOC00022,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00022,Store 00022,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00023,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00023,Store 00023,General Trade,North-Z1-A1
+North,North-Z1,LOC00024,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00024,Store 00024,Wholesale,North-Z1-A1
+North,North-Z1,LOC00025,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00025,Store 00025,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00026,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00026,Store 00026,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00027,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00027,Store 00027,Wholesale,North-Z1-A1
+North,North-Z1,LOC00028,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00028,Store 00028,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00029,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00029,Store 00029,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00030,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00030,Store 00030,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00031,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00031,Store 00031,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00032,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00032,Store 00032,Modern Trade,North-Z1-A1
+North,North-Z1,LOC00033,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00033,Store 00033,Wholesale,North-Z1-A1
+North,North-Z1,LOC00034,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00034,Store 00034,General Trade,North-Z1-A1
+North,North-Z1,LOC00035,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00035,Store 00035,General Trade,North-Z1-A1
+North,North-Z1,LOC00036,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00036,Store 00036,General Trade,North-Z1-A1
+North,North-Z1,LOC00037,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00037,Store 00037,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00038,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0003,Rep 0003,OUT00038,Store 00038,Wholesale,North-Z1-A1
+North,North-Z1,LOC00039,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0002,Rep 0002,OUT00039,Store 00039,Wholesale,North-Z1-A1
+North,North-Z1,LOC00040,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,SR0001,Rep 0001,OUT00040,Store 00040,Pharmacy,North-Z1-A1
+North,North-Z1,LOC00041,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00041,Store 00041,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00042,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00042,Store 00042,Wholesale,North-Z1-A2
+North,North-Z1,LOC00043,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00043,Store 00043,General Trade,North-Z1-A2
+North,North-Z1,LOC00044,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00044,Store 00044,General Trade,North-Z1-A2
+North,North-Z1,LOC00045,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00045,Store 00045,Wholesale,North-Z1-A2
+North,North-Z1,LOC00046,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00046,Store 00046,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00047,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00047,Store 00047,Wholesale,North-Z1-A2
+North,North-Z1,LOC00048,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00048,Store 00048,Pharmacy,North-Z1-A2
+North,North-Z1,LOC00049,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00049,Store 00049,Wholesale,North-Z1-A2
+North,North-Z1,LOC00050,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00050,Store 00050,Wholesale,North-Z1-A2
+North,North-Z1,LOC00051,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00051,Store 00051,Wholesale,North-Z1-A2
+North,North-Z1,LOC00052,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00052,Store 00052,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00053,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00053,Store 00053,General Trade,North-Z1-A2
+North,North-Z1,LOC00054,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00054,Store 00054,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00055,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00055,Store 00055,General Trade,North-Z1-A2
+North,North-Z1,LOC00056,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00056,Store 00056,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00057,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00057,Store 00057,Pharmacy,North-Z1-A2
+North,North-Z1,LOC00058,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00058,Store 00058,General Trade,North-Z1-A2
+North,North-Z1,LOC00059,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00059,Store 00059,General Trade,North-Z1-A2
+North,North-Z1,LOC00060,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00060,Store 00060,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00061,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00061,Store 00061,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00062,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00062,Store 00062,Wholesale,North-Z1-A2
+North,North-Z1,LOC00063,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00063,Store 00063,Wholesale,North-Z1-A2
+North,North-Z1,LOC00064,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00064,Store 00064,Pharmacy,North-Z1-A2
+North,North-Z1,LOC00065,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00065,Store 00065,Wholesale,North-Z1-A2
+North,North-Z1,LOC00066,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00066,Store 00066,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00067,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00067,Store 00067,Pharmacy,North-Z1-A2
+North,North-Z1,LOC00068,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00068,Store 00068,General Trade,North-Z1-A2
+North,North-Z1,LOC00069,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00069,Store 00069,General Trade,North-Z1-A2
+North,North-Z1,LOC00070,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00070,Store 00070,General Trade,North-Z1-A2
+North,North-Z1,LOC00071,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00071,Store 00071,Wholesale,North-Z1-A2
+North,North-Z1,LOC00072,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00072,Store 00072,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00073,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00073,Store 00073,General Trade,North-Z1-A2
+North,North-Z1,LOC00074,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00074,Store 00074,Wholesale,North-Z1-A2
+North,North-Z1,LOC00075,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00075,Store 00075,General Trade,North-Z1-A2
+North,North-Z1,LOC00076,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00076,Store 00076,Wholesale,North-Z1-A2
+North,North-Z1,LOC00077,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0005,Rep 0005,OUT00077,Store 00077,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00078,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00078,Store 00078,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00079,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0004,Rep 0004,OUT00079,Store 00079,Modern Trade,North-Z1-A2
+North,North-Z1,LOC00080,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,SR0006,Rep 0006,OUT00080,Store 00080,Wholesale,North-Z1-A2
+North,North-Z2,LOC00081,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00081,Store 00081,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00082,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00082,Store 00082,General Trade,North-Z2-A2
+North,North-Z2,LOC00083,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00083,Store 00083,General Trade,North-Z2-A2
+North,North-Z2,LOC00084,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00084,Store 00084,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00085,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00085,Store 00085,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00086,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00086,Store 00086,Wholesale,North-Z2-A2
+North,North-Z2,LOC00087,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00087,Store 00087,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00088,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00088,Store 00088,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00089,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00089,Store 00089,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00090,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00090,Store 00090,Wholesale,North-Z2-A2
+North,North-Z2,LOC00091,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00091,Store 00091,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00092,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00092,Store 00092,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00093,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00093,Store 00093,General Trade,North-Z2-A2
+North,North-Z2,LOC00094,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00094,Store 00094,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00095,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00095,Store 00095,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00096,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00096,Store 00096,General Trade,North-Z2-A2
+North,North-Z2,LOC00097,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00097,Store 00097,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00098,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00098,Store 00098,Wholesale,North-Z2-A2
+North,North-Z2,LOC00099,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00099,Store 00099,General Trade,North-Z2-A2
+North,North-Z2,LOC00100,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00100,Store 00100,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00101,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00101,Store 00101,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00102,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00102,Store 00102,Wholesale,North-Z2-A2
+North,North-Z2,LOC00103,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00103,Store 00103,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00104,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00104,Store 00104,Wholesale,North-Z2-A2
+North,North-Z2,LOC00105,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00105,Store 00105,Wholesale,North-Z2-A2
+North,North-Z2,LOC00106,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00106,Store 00106,Wholesale,North-Z2-A2
+North,North-Z2,LOC00107,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00107,Store 00107,General Trade,North-Z2-A2
+North,North-Z2,LOC00108,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00108,Store 00108,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00109,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00109,Store 00109,General Trade,North-Z2-A2
+North,North-Z2,LOC00110,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00110,Store 00110,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00111,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00111,Store 00111,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00112,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00112,Store 00112,General Trade,North-Z2-A2
+North,North-Z2,LOC00113,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00113,Store 00113,General Trade,North-Z2-A2
+North,North-Z2,LOC00114,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00114,Store 00114,Wholesale,North-Z2-A2
+North,North-Z2,LOC00115,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00115,Store 00115,General Trade,North-Z2-A2
+North,North-Z2,LOC00116,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00116,Store 00116,Pharmacy,North-Z2-A2
+North,North-Z2,LOC00117,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0009,Rep 0009,OUT00117,Store 00117,Wholesale,North-Z2-A2
+North,North-Z2,LOC00118,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00118,Store 00118,Modern Trade,North-Z2-A2
+North,North-Z2,LOC00119,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0008,Rep 0008,OUT00119,Store 00119,Wholesale,North-Z2-A2
+North,North-Z2,LOC00120,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,SR0007,Rep 0007,OUT00120,Store 00120,General Trade,North-Z2-A2
+North,North-Z2,LOC00121,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00121,Store 00121,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00122,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00122,Store 00122,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00123,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00123,Store 00123,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00124,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00124,Store 00124,General Trade,North-Z2-A1
+North,North-Z2,LOC00125,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00125,Store 00125,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00126,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00126,Store 00126,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00127,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00127,Store 00127,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00128,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00128,Store 00128,Wholesale,North-Z2-A1
+North,North-Z2,LOC00129,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00129,Store 00129,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00130,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00130,Store 00130,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00131,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00131,Store 00131,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00132,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00132,Store 00132,Wholesale,North-Z2-A1
+North,North-Z2,LOC00133,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00133,Store 00133,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00134,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00134,Store 00134,General Trade,North-Z2-A1
+North,North-Z2,LOC00135,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00135,Store 00135,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00136,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00136,Store 00136,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00137,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00137,Store 00137,General Trade,North-Z2-A1
+North,North-Z2,LOC00138,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00138,Store 00138,Wholesale,North-Z2-A1
+North,North-Z2,LOC00139,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00139,Store 00139,General Trade,North-Z2-A1
+North,North-Z2,LOC00140,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00140,Store 00140,Wholesale,North-Z2-A1
+North,North-Z2,LOC00141,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00141,Store 00141,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00142,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00142,Store 00142,Wholesale,North-Z2-A1
+North,North-Z2,LOC00143,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00143,Store 00143,Wholesale,North-Z2-A1
+North,North-Z2,LOC00144,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00144,Store 00144,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00145,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00145,Store 00145,General Trade,North-Z2-A1
+North,North-Z2,LOC00146,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00146,Store 00146,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00147,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00147,Store 00147,General Trade,North-Z2-A1
+North,North-Z2,LOC00148,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00148,Store 00148,General Trade,North-Z2-A1
+North,North-Z2,LOC00149,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00149,Store 00149,Wholesale,North-Z2-A1
+North,North-Z2,LOC00150,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00150,Store 00150,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00151,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00151,Store 00151,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00152,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00152,Store 00152,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00153,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00153,Store 00153,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00154,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00154,Store 00154,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00155,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00155,Store 00155,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00156,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00156,Store 00156,Wholesale,North-Z2-A1
+North,North-Z2,LOC00157,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00157,Store 00157,Modern Trade,North-Z2-A1
+North,North-Z2,LOC00158,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0012,Rep 0012,OUT00158,Store 00158,Pharmacy,North-Z2-A1
+North,North-Z2,LOC00159,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0010,Rep 0010,OUT00159,Store 00159,General Trade,North-Z2-A1
+North,North-Z2,LOC00160,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,SR0011,Rep 0011,OUT00160,Store 00160,General Trade,North-Z2-A1
+South,South-Z1,LOC00161,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00161,Store 00161,Modern Trade,South-Z1-A1
+South,South-Z1,LOC00162,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00162,Store 00162,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00163,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00163,Store 00163,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00164,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00164,Store 00164,Wholesale,South-Z1-A1
+South,South-Z1,LOC00165,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00165,Store 00165,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00166,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00166,Store 00166,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00167,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00167,Store 00167,Wholesale,South-Z1-A1
+South,South-Z1,LOC00168,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00168,Store 00168,Modern Trade,South-Z1-A1
+South,South-Z1,LOC00169,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00169,Store 00169,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00170,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00170,Store 00170,Wholesale,South-Z1-A1
+South,South-Z1,LOC00171,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00171,Store 00171,Modern Trade,South-Z1-A1
+South,South-Z1,LOC00172,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00172,Store 00172,General Trade,South-Z1-A1
+South,South-Z1,LOC00173,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00173,Store 00173,Wholesale,South-Z1-A1
+South,South-Z1,LOC00174,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00174,Store 00174,Modern Trade,South-Z1-A1
+South,South-Z1,LOC00175,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00175,Store 00175,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00176,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00176,Store 00176,General Trade,South-Z1-A1
+South,South-Z1,LOC00177,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00177,Store 00177,General Trade,South-Z1-A1
+South,South-Z1,LOC00178,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00178,Store 00178,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00179,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00179,Store 00179,General Trade,South-Z1-A1
+South,South-Z1,LOC00180,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00180,Store 00180,General Trade,South-Z1-A1
+South,South-Z1,LOC00181,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00181,Store 00181,Wholesale,South-Z1-A1
+South,South-Z1,LOC00182,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00182,Store 00182,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00183,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00183,Store 00183,General Trade,South-Z1-A1
+South,South-Z1,LOC00184,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00184,Store 00184,Modern Trade,South-Z1-A1
+South,South-Z1,LOC00185,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00185,Store 00185,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00186,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00186,Store 00186,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00187,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00187,Store 00187,Wholesale,South-Z1-A1
+South,South-Z1,LOC00188,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00188,Store 00188,General Trade,South-Z1-A1
+South,South-Z1,LOC00189,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00189,Store 00189,General Trade,South-Z1-A1
+South,South-Z1,LOC00190,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00190,Store 00190,General Trade,South-Z1-A1
+South,South-Z1,LOC00191,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00191,Store 00191,General Trade,South-Z1-A1
+South,South-Z1,LOC00192,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00192,Store 00192,Wholesale,South-Z1-A1
+South,South-Z1,LOC00193,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00193,Store 00193,General Trade,South-Z1-A1
+South,South-Z1,LOC00194,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00194,Store 00194,Wholesale,South-Z1-A1
+South,South-Z1,LOC00195,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00195,Store 00195,Wholesale,South-Z1-A1
+South,South-Z1,LOC00196,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00196,Store 00196,Wholesale,South-Z1-A1
+South,South-Z1,LOC00197,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0014,Rep 0014,OUT00197,Store 00197,General Trade,South-Z1-A1
+South,South-Z1,LOC00198,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0015,Rep 0015,OUT00198,Store 00198,Pharmacy,South-Z1-A1
+South,South-Z1,LOC00199,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00199,Store 00199,Wholesale,South-Z1-A1
+South,South-Z1,LOC00200,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,SR0013,Rep 0013,OUT00200,Store 00200,Wholesale,South-Z1-A1
+South,South-Z1,LOC00201,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00201,Store 00201,General Trade,South-Z1-A2
+South,South-Z1,LOC00202,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00202,Store 00202,General Trade,South-Z1-A2
+South,South-Z1,LOC00203,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00203,Store 00203,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00204,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00204,Store 00204,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00205,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00205,Store 00205,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00206,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00206,Store 00206,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00207,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00207,Store 00207,Wholesale,South-Z1-A2
+South,South-Z1,LOC00208,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00208,Store 00208,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00209,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00209,Store 00209,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00210,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00210,Store 00210,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00211,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00211,Store 00211,General Trade,South-Z1-A2
+South,South-Z1,LOC00212,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00212,Store 00212,Wholesale,South-Z1-A2
+South,South-Z1,LOC00213,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00213,Store 00213,Wholesale,South-Z1-A2
+South,South-Z1,LOC00214,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00214,Store 00214,General Trade,South-Z1-A2
+South,South-Z1,LOC00215,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00215,Store 00215,General Trade,South-Z1-A2
+South,South-Z1,LOC00216,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00216,Store 00216,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00217,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00217,Store 00217,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00218,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00218,Store 00218,Wholesale,South-Z1-A2
+South,South-Z1,LOC00219,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00219,Store 00219,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00220,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00220,Store 00220,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00221,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00221,Store 00221,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00222,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00222,Store 00222,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00223,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00223,Store 00223,General Trade,South-Z1-A2
+South,South-Z1,LOC00224,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00224,Store 00224,General Trade,South-Z1-A2
+South,South-Z1,LOC00225,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00225,Store 00225,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00226,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00226,Store 00226,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00227,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00227,Store 00227,General Trade,South-Z1-A2
+South,South-Z1,LOC00228,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00228,Store 00228,Wholesale,South-Z1-A2
+South,South-Z1,LOC00229,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00229,Store 00229,Wholesale,South-Z1-A2
+South,South-Z1,LOC00230,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00230,Store 00230,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00231,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00231,Store 00231,Wholesale,South-Z1-A2
+South,South-Z1,LOC00232,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00232,Store 00232,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00233,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00233,Store 00233,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00234,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00234,Store 00234,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00235,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00235,Store 00235,Wholesale,South-Z1-A2
+South,South-Z1,LOC00236,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00236,Store 00236,Pharmacy,South-Z1-A2
+South,South-Z1,LOC00237,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00237,Store 00237,Modern Trade,South-Z1-A2
+South,South-Z1,LOC00238,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0017,Rep 0017,OUT00238,Store 00238,General Trade,South-Z1-A2
+South,South-Z1,LOC00239,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0016,Rep 0016,OUT00239,Store 00239,General Trade,South-Z1-A2
+South,South-Z1,LOC00240,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,SR0018,Rep 0018,OUT00240,Store 00240,Wholesale,South-Z1-A2
+South,South-Z2,LOC00241,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00241,Store 00241,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00242,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00242,Store 00242,General Trade,South-Z2-A3
+South,South-Z2,LOC00243,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00243,Store 00243,General Trade,South-Z2-A3
+South,South-Z2,LOC00244,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00244,Store 00244,Wholesale,South-Z2-A3
+South,South-Z2,LOC00245,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00245,Store 00245,General Trade,South-Z2-A3
+South,South-Z2,LOC00246,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00246,Store 00246,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00247,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00247,Store 00247,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00248,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00248,Store 00248,General Trade,South-Z2-A3
+South,South-Z2,LOC00249,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00249,Store 00249,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00250,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00250,Store 00250,General Trade,South-Z2-A3
+South,South-Z2,LOC00251,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00251,Store 00251,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00252,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00252,Store 00252,General Trade,South-Z2-A3
+South,South-Z2,LOC00253,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00253,Store 00253,General Trade,South-Z2-A3
+South,South-Z2,LOC00254,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00254,Store 00254,General Trade,South-Z2-A3
+South,South-Z2,LOC00255,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00255,Store 00255,General Trade,South-Z2-A3
+South,South-Z2,LOC00256,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00256,Store 00256,General Trade,South-Z2-A3
+South,South-Z2,LOC00257,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00257,Store 00257,General Trade,South-Z2-A3
+South,South-Z2,LOC00258,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00258,Store 00258,Wholesale,South-Z2-A3
+South,South-Z2,LOC00259,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00259,Store 00259,Wholesale,South-Z2-A3
+South,South-Z2,LOC00260,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00260,Store 00260,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00261,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00261,Store 00261,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00262,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00262,Store 00262,Wholesale,South-Z2-A3
+South,South-Z2,LOC00263,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00263,Store 00263,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00264,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00264,Store 00264,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00265,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00265,Store 00265,General Trade,South-Z2-A3
+South,South-Z2,LOC00266,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00266,Store 00266,General Trade,South-Z2-A3
+South,South-Z2,LOC00267,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00267,Store 00267,General Trade,South-Z2-A3
+South,South-Z2,LOC00268,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00268,Store 00268,General Trade,South-Z2-A3
+South,South-Z2,LOC00269,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00269,Store 00269,Wholesale,South-Z2-A3
+South,South-Z2,LOC00270,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00270,Store 00270,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00271,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00271,Store 00271,General Trade,South-Z2-A3
+South,South-Z2,LOC00272,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00272,Store 00272,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00273,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00273,Store 00273,Wholesale,South-Z2-A3
+South,South-Z2,LOC00274,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00274,Store 00274,General Trade,South-Z2-A3
+South,South-Z2,LOC00275,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00275,Store 00275,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00276,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0019,Rep 0019,OUT00276,Store 00276,General Trade,South-Z2-A3
+South,South-Z2,LOC00277,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0020,Rep 0020,OUT00277,Store 00277,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00278,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00278,Store 00278,General Trade,South-Z2-A3
+South,South-Z2,LOC00279,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00279,Store 00279,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00280,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,SR0021,Rep 0021,OUT00280,Store 00280,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00281,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00281,Store 00281,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00282,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00282,Store 00282,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00283,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00283,Store 00283,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00284,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00284,Store 00284,Wholesale,South-Z2-A3
+South,South-Z2,LOC00285,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00285,Store 00285,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00286,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00286,Store 00286,General Trade,South-Z2-A3
+South,South-Z2,LOC00287,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00287,Store 00287,Wholesale,South-Z2-A3
+South,South-Z2,LOC00288,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00288,Store 00288,Wholesale,South-Z2-A3
+South,South-Z2,LOC00289,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00289,Store 00289,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00290,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00290,Store 00290,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00291,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00291,Store 00291,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00292,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00292,Store 00292,Wholesale,South-Z2-A3
+South,South-Z2,LOC00293,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00293,Store 00293,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00294,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00294,Store 00294,General Trade,South-Z2-A3
+South,South-Z2,LOC00295,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00295,Store 00295,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00296,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00296,Store 00296,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00297,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00297,Store 00297,General Trade,South-Z2-A3
+South,South-Z2,LOC00298,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00298,Store 00298,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00299,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00299,Store 00299,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00300,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00300,Store 00300,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00301,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00301,Store 00301,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00302,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00302,Store 00302,Wholesale,South-Z2-A3
+South,South-Z2,LOC00303,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00303,Store 00303,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00304,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00304,Store 00304,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00305,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00305,Store 00305,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00306,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00306,Store 00306,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00307,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00307,Store 00307,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00308,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00308,Store 00308,Wholesale,South-Z2-A3
+South,South-Z2,LOC00309,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00309,Store 00309,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00310,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00310,Store 00310,Wholesale,South-Z2-A3
+South,South-Z2,LOC00311,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00311,Store 00311,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00312,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00312,Store 00312,Wholesale,South-Z2-A3
+South,South-Z2,LOC00313,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00313,Store 00313,Wholesale,South-Z2-A3
+South,South-Z2,LOC00314,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00314,Store 00314,Modern Trade,South-Z2-A3
+South,South-Z2,LOC00315,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00315,Store 00315,Wholesale,South-Z2-A3
+South,South-Z2,LOC00316,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0022,Rep 0022,OUT00316,Store 00316,General Trade,South-Z2-A3
+South,South-Z2,LOC00317,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00317,Store 00317,Wholesale,South-Z2-A3
+South,South-Z2,LOC00318,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0023,Rep 0023,OUT00318,Store 00318,Pharmacy,South-Z2-A3
+South,South-Z2,LOC00319,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00319,Store 00319,General Trade,South-Z2-A3
+South,South-Z2,LOC00320,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,SR0024,Rep 0024,OUT00320,Store 00320,Wholesale,South-Z2-A3
+East,East-Z1,LOC00321,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00321,Store 00321,General Trade,East-Z1-A2
+East,East-Z1,LOC00322,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00322,Store 00322,Wholesale,East-Z1-A2
+East,East-Z1,LOC00323,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00323,Store 00323,General Trade,East-Z1-A2
+East,East-Z1,LOC00324,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00324,Store 00324,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00325,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00325,Store 00325,General Trade,East-Z1-A2
+East,East-Z1,LOC00326,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00326,Store 00326,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00327,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00327,Store 00327,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00328,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00328,Store 00328,Wholesale,East-Z1-A2
+East,East-Z1,LOC00329,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00329,Store 00329,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00330,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00330,Store 00330,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00331,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00331,Store 00331,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00332,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00332,Store 00332,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00333,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00333,Store 00333,Wholesale,East-Z1-A2
+East,East-Z1,LOC00334,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00334,Store 00334,General Trade,East-Z1-A2
+East,East-Z1,LOC00335,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00335,Store 00335,Wholesale,East-Z1-A2
+East,East-Z1,LOC00336,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00336,Store 00336,General Trade,East-Z1-A2
+East,East-Z1,LOC00337,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00337,Store 00337,Wholesale,East-Z1-A2
+East,East-Z1,LOC00338,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00338,Store 00338,Wholesale,East-Z1-A2
+East,East-Z1,LOC00339,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00339,Store 00339,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00340,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00340,Store 00340,Wholesale,East-Z1-A2
+East,East-Z1,LOC00341,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00341,Store 00341,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00342,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00342,Store 00342,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00343,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00343,Store 00343,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00344,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00344,Store 00344,Wholesale,East-Z1-A2
+East,East-Z1,LOC00345,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00345,Store 00345,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00346,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00346,Store 00346,General Trade,East-Z1-A2
+East,East-Z1,LOC00347,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00347,Store 00347,General Trade,East-Z1-A2
+East,East-Z1,LOC00348,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00348,Store 00348,General Trade,East-Z1-A2
+East,East-Z1,LOC00349,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00349,Store 00349,Wholesale,East-Z1-A2
+East,East-Z1,LOC00350,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00350,Store 00350,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00351,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00351,Store 00351,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00352,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00352,Store 00352,Wholesale,East-Z1-A2
+East,East-Z1,LOC00353,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00353,Store 00353,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00354,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00354,Store 00354,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00355,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00355,Store 00355,Pharmacy,East-Z1-A2
+East,East-Z1,LOC00356,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00356,Store 00356,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00357,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00357,Store 00357,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00358,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0026,Rep 0026,OUT00358,Store 00358,Modern Trade,East-Z1-A2
+East,East-Z1,LOC00359,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0025,Rep 0025,OUT00359,Store 00359,General Trade,East-Z1-A2
+East,East-Z1,LOC00360,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,SR0027,Rep 0027,OUT00360,Store 00360,General Trade,East-Z1-A2
+East,East-Z1,LOC00361,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00361,Store 00361,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00362,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00362,Store 00362,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00363,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00363,Store 00363,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00364,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00364,Store 00364,Wholesale,East-Z1-A3
+East,East-Z1,LOC00365,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00365,Store 00365,Wholesale,East-Z1-A3
+East,East-Z1,LOC00366,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00366,Store 00366,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00367,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00367,Store 00367,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00368,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00368,Store 00368,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00369,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00369,Store 00369,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00370,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00370,Store 00370,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00371,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00371,Store 00371,Wholesale,East-Z1-A3
+East,East-Z1,LOC00372,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00372,Store 00372,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00373,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00373,Store 00373,General Trade,East-Z1-A3
+East,East-Z1,LOC00374,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00374,Store 00374,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00375,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00375,Store 00375,Wholesale,East-Z1-A3
+East,East-Z1,LOC00376,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00376,Store 00376,General Trade,East-Z1-A3
+East,East-Z1,LOC00377,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00377,Store 00377,Wholesale,East-Z1-A3
+East,East-Z1,LOC00378,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00378,Store 00378,Wholesale,East-Z1-A3
+East,East-Z1,LOC00379,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00379,Store 00379,General Trade,East-Z1-A3
+East,East-Z1,LOC00380,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00380,Store 00380,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00381,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00381,Store 00381,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00382,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00382,Store 00382,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00383,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00383,Store 00383,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00384,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00384,Store 00384,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00385,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00385,Store 00385,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00386,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00386,Store 00386,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00387,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00387,Store 00387,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00388,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00388,Store 00388,General Trade,East-Z1-A3
+East,East-Z1,LOC00389,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00389,Store 00389,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00390,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00390,Store 00390,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00391,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00391,Store 00391,Modern Trade,East-Z1-A3
+East,East-Z1,LOC00392,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00392,Store 00392,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00393,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00393,Store 00393,General Trade,East-Z1-A3
+East,East-Z1,LOC00394,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00394,Store 00394,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00395,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00395,Store 00395,Wholesale,East-Z1-A3
+East,East-Z1,LOC00396,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00396,Store 00396,Wholesale,East-Z1-A3
+East,East-Z1,LOC00397,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0029,Rep 0029,OUT00397,Store 00397,General Trade,East-Z1-A3
+East,East-Z1,LOC00398,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00398,Store 00398,Pharmacy,East-Z1-A3
+East,East-Z1,LOC00399,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0030,Rep 0030,OUT00399,Store 00399,General Trade,East-Z1-A3
+East,East-Z1,LOC00400,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,SR0028,Rep 0028,OUT00400,Store 00400,General Trade,East-Z1-A3
+East,East-Z2,LOC00401,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00401,Store 00401,General Trade,East-Z2-A2
+East,East-Z2,LOC00402,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00402,Store 00402,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00403,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00403,Store 00403,General Trade,East-Z2-A2
+East,East-Z2,LOC00404,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00404,Store 00404,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00405,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00405,Store 00405,Wholesale,East-Z2-A2
+East,East-Z2,LOC00406,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00406,Store 00406,General Trade,East-Z2-A2
+East,East-Z2,LOC00407,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00407,Store 00407,General Trade,East-Z2-A2
+East,East-Z2,LOC00408,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00408,Store 00408,General Trade,East-Z2-A2
+East,East-Z2,LOC00409,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00409,Store 00409,Wholesale,East-Z2-A2
+East,East-Z2,LOC00410,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00410,Store 00410,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00411,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00411,Store 00411,General Trade,East-Z2-A2
+East,East-Z2,LOC00412,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00412,Store 00412,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00413,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00413,Store 00413,General Trade,East-Z2-A2
+East,East-Z2,LOC00414,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00414,Store 00414,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00415,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00415,Store 00415,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00416,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00416,Store 00416,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00417,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00417,Store 00417,Wholesale,East-Z2-A2
+East,East-Z2,LOC00418,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00418,Store 00418,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00419,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00419,Store 00419,General Trade,East-Z2-A2
+East,East-Z2,LOC00420,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00420,Store 00420,General Trade,East-Z2-A2
+East,East-Z2,LOC00421,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00421,Store 00421,General Trade,East-Z2-A2
+East,East-Z2,LOC00422,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00422,Store 00422,Wholesale,East-Z2-A2
+East,East-Z2,LOC00423,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00423,Store 00423,Wholesale,East-Z2-A2
+East,East-Z2,LOC00424,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00424,Store 00424,Wholesale,East-Z2-A2
+East,East-Z2,LOC00425,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00425,Store 00425,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00426,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00426,Store 00426,General Trade,East-Z2-A2
+East,East-Z2,LOC00427,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00427,Store 00427,Wholesale,East-Z2-A2
+East,East-Z2,LOC00428,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00428,Store 00428,General Trade,East-Z2-A2
+East,East-Z2,LOC00429,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00429,Store 00429,Modern Trade,East-Z2-A2
+East,East-Z2,LOC00430,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00430,Store 00430,Wholesale,East-Z2-A2
+East,East-Z2,LOC00431,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00431,Store 00431,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00432,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00432,Store 00432,Wholesale,East-Z2-A2
+East,East-Z2,LOC00433,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00433,Store 00433,General Trade,East-Z2-A2
+East,East-Z2,LOC00434,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00434,Store 00434,Wholesale,East-Z2-A2
+East,East-Z2,LOC00435,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00435,Store 00435,General Trade,East-Z2-A2
+East,East-Z2,LOC00436,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0031,Rep 0031,OUT00436,Store 00436,Pharmacy,East-Z2-A2
+East,East-Z2,LOC00437,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00437,Store 00437,Wholesale,East-Z2-A2
+East,East-Z2,LOC00438,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00438,Store 00438,General Trade,East-Z2-A2
+East,East-Z2,LOC00439,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0032,Rep 0032,OUT00439,Store 00439,General Trade,East-Z2-A2
+East,East-Z2,LOC00440,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,SR0033,Rep 0033,OUT00440,Store 00440,General Trade,East-Z2-A2
+East,East-Z2,LOC00441,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00441,Store 00441,Pharmacy,East-Z2-A1
+East,East-Z2,LOC00442,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00442,Store 00442,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00443,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00443,Store 00443,Pharmacy,East-Z2-A1
+East,East-Z2,LOC00444,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00444,Store 00444,Wholesale,East-Z2-A1
+East,East-Z2,LOC00445,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00445,Store 00445,Wholesale,East-Z2-A1
+East,East-Z2,LOC00446,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00446,Store 00446,General Trade,East-Z2-A1
+East,East-Z2,LOC00447,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00447,Store 00447,Pharmacy,East-Z2-A1
+East,East-Z2,LOC00448,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00448,Store 00448,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00449,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00449,Store 00449,Wholesale,East-Z2-A1
+East,East-Z2,LOC00450,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00450,Store 00450,Wholesale,East-Z2-A1
+East,East-Z2,LOC00451,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00451,Store 00451,Wholesale,East-Z2-A1
+East,East-Z2,LOC00452,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00452,Store 00452,Pharmacy,East-Z2-A1
+East,East-Z2,LOC00453,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00453,Store 00453,General Trade,East-Z2-A1
+East,East-Z2,LOC00454,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00454,Store 00454,Wholesale,East-Z2-A1
+East,East-Z2,LOC00455,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00455,Store 00455,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00456,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00456,Store 00456,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00457,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00457,Store 00457,General Trade,East-Z2-A1
+East,East-Z2,LOC00458,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00458,Store 00458,General Trade,East-Z2-A1
+East,East-Z2,LOC00459,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00459,Store 00459,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00460,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00460,Store 00460,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00461,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00461,Store 00461,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00462,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00462,Store 00462,Wholesale,East-Z2-A1
+East,East-Z2,LOC00463,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00463,Store 00463,Wholesale,East-Z2-A1
+East,East-Z2,LOC00464,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00464,Store 00464,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00465,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00465,Store 00465,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00466,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00466,Store 00466,General Trade,East-Z2-A1
+East,East-Z2,LOC00467,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00467,Store 00467,Wholesale,East-Z2-A1
+East,East-Z2,LOC00468,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00468,Store 00468,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00469,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0036,Rep 0036,OUT00469,Store 00469,General Trade,East-Z2-A1
+East,East-Z2,LOC00470,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00470,Store 00470,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00471,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00471,Store 00471,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00472,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00472,Store 00472,General Trade,East-Z2-A1
+East,East-Z2,LOC00473,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00473,Store 00473,Wholesale,East-Z2-A1
+East,East-Z2,LOC00474,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00474,Store 00474,Wholesale,East-Z2-A1
+East,East-Z2,LOC00475,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00475,Store 00475,Wholesale,East-Z2-A1
+East,East-Z2,LOC00476,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00476,Store 00476,Wholesale,East-Z2-A1
+East,East-Z2,LOC00477,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00477,Store 00477,Wholesale,East-Z2-A1
+East,East-Z2,LOC00478,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00478,Store 00478,Modern Trade,East-Z2-A1
+East,East-Z2,LOC00479,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0034,Rep 0034,OUT00479,Store 00479,Pharmacy,East-Z2-A1
+East,East-Z2,LOC00480,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,SR0035,Rep 0035,OUT00480,Store 00480,Wholesale,East-Z2-A1
+West,West-Z1,LOC00481,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00481,Store 00481,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00482,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00482,Store 00482,Wholesale,West-Z1-A3
+West,West-Z1,LOC00483,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00483,Store 00483,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00484,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00484,Store 00484,Wholesale,West-Z1-A3
+West,West-Z1,LOC00485,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00485,Store 00485,Wholesale,West-Z1-A3
+West,West-Z1,LOC00486,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00486,Store 00486,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00487,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00487,Store 00487,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00488,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00488,Store 00488,Wholesale,West-Z1-A3
+West,West-Z1,LOC00489,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00489,Store 00489,Wholesale,West-Z1-A3
+West,West-Z1,LOC00490,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00490,Store 00490,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00491,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00491,Store 00491,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00492,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00492,Store 00492,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00493,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00493,Store 00493,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00494,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00494,Store 00494,General Trade,West-Z1-A3
+West,West-Z1,LOC00495,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00495,Store 00495,General Trade,West-Z1-A3
+West,West-Z1,LOC00496,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00496,Store 00496,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00497,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00497,Store 00497,General Trade,West-Z1-A3
+West,West-Z1,LOC00498,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00498,Store 00498,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00499,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00499,Store 00499,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00500,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00500,Store 00500,General Trade,West-Z1-A3
+West,West-Z1,LOC00501,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00501,Store 00501,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00502,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00502,Store 00502,Wholesale,West-Z1-A3
+West,West-Z1,LOC00503,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00503,Store 00503,General Trade,West-Z1-A3
+West,West-Z1,LOC00504,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00504,Store 00504,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00505,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00505,Store 00505,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00506,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00506,Store 00506,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00507,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00507,Store 00507,General Trade,West-Z1-A3
+West,West-Z1,LOC00508,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00508,Store 00508,Wholesale,West-Z1-A3
+West,West-Z1,LOC00509,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00509,Store 00509,General Trade,West-Z1-A3
+West,West-Z1,LOC00510,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00510,Store 00510,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00511,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00511,Store 00511,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00512,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00512,Store 00512,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00513,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00513,Store 00513,Pharmacy,West-Z1-A3
+West,West-Z1,LOC00514,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00514,Store 00514,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00515,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00515,Store 00515,Wholesale,West-Z1-A3
+West,West-Z1,LOC00516,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0037,Rep 0037,OUT00516,Store 00516,Wholesale,West-Z1-A3
+West,West-Z1,LOC00517,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00517,Store 00517,Modern Trade,West-Z1-A3
+West,West-Z1,LOC00518,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00518,Store 00518,Wholesale,West-Z1-A3
+West,West-Z1,LOC00519,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0038,Rep 0038,OUT00519,Store 00519,General Trade,West-Z1-A3
+West,West-Z1,LOC00520,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,SR0039,Rep 0039,OUT00520,Store 00520,General Trade,West-Z1-A3
+West,West-Z1,LOC00521,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00521,Store 00521,Wholesale,West-Z1-A2
+West,West-Z1,LOC00522,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00522,Store 00522,General Trade,West-Z1-A2
+West,West-Z1,LOC00523,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00523,Store 00523,General Trade,West-Z1-A2
+West,West-Z1,LOC00524,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00524,Store 00524,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00525,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00525,Store 00525,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00526,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00526,Store 00526,Wholesale,West-Z1-A2
+West,West-Z1,LOC00527,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00527,Store 00527,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00528,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00528,Store 00528,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00529,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00529,Store 00529,General Trade,West-Z1-A2
+West,West-Z1,LOC00530,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00530,Store 00530,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00531,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00531,Store 00531,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00532,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00532,Store 00532,General Trade,West-Z1-A2
+West,West-Z1,LOC00533,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00533,Store 00533,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00534,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00534,Store 00534,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00535,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00535,Store 00535,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00536,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00536,Store 00536,General Trade,West-Z1-A2
+West,West-Z1,LOC00537,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00537,Store 00537,General Trade,West-Z1-A2
+West,West-Z1,LOC00538,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00538,Store 00538,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00539,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00539,Store 00539,General Trade,West-Z1-A2
+West,West-Z1,LOC00540,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00540,Store 00540,General Trade,West-Z1-A2
+West,West-Z1,LOC00541,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00541,Store 00541,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00542,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00542,Store 00542,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00543,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00543,Store 00543,Wholesale,West-Z1-A2
+West,West-Z1,LOC00544,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00544,Store 00544,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00545,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00545,Store 00545,General Trade,West-Z1-A2
+West,West-Z1,LOC00546,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00546,Store 00546,General Trade,West-Z1-A2
+West,West-Z1,LOC00547,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00547,Store 00547,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00548,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00548,Store 00548,Wholesale,West-Z1-A2
+West,West-Z1,LOC00549,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00549,Store 00549,Wholesale,West-Z1-A2
+West,West-Z1,LOC00550,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00550,Store 00550,Wholesale,West-Z1-A2
+West,West-Z1,LOC00551,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00551,Store 00551,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00552,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00552,Store 00552,General Trade,West-Z1-A2
+West,West-Z1,LOC00553,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00553,Store 00553,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00554,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00554,Store 00554,Wholesale,West-Z1-A2
+West,West-Z1,LOC00555,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00555,Store 00555,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00556,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00556,Store 00556,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00557,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0040,Rep 0040,OUT00557,Store 00557,Modern Trade,West-Z1-A2
+West,West-Z1,LOC00558,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00558,Store 00558,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00559,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0042,Rep 0042,OUT00559,Store 00559,Pharmacy,West-Z1-A2
+West,West-Z1,LOC00560,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,SR0041,Rep 0041,OUT00560,Store 00560,Wholesale,West-Z1-A2
+West,West-Z2,LOC00561,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00561,Store 00561,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00562,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00562,Store 00562,Wholesale,West-Z2-A2
+West,West-Z2,LOC00563,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00563,Store 00563,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00564,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00564,Store 00564,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00565,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00565,Store 00565,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00566,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00566,Store 00566,Wholesale,West-Z2-A2
+West,West-Z2,LOC00567,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00567,Store 00567,General Trade,West-Z2-A2
+West,West-Z2,LOC00568,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00568,Store 00568,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00569,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00569,Store 00569,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00570,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00570,Store 00570,Wholesale,West-Z2-A2
+West,West-Z2,LOC00571,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00571,Store 00571,General Trade,West-Z2-A2
+West,West-Z2,LOC00572,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00572,Store 00572,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00573,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00573,Store 00573,General Trade,West-Z2-A2
+West,West-Z2,LOC00574,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00574,Store 00574,General Trade,West-Z2-A2
+West,West-Z2,LOC00575,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00575,Store 00575,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00576,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00576,Store 00576,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00577,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00577,Store 00577,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00578,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00578,Store 00578,Wholesale,West-Z2-A2
+West,West-Z2,LOC00579,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00579,Store 00579,General Trade,West-Z2-A2
+West,West-Z2,LOC00580,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00580,Store 00580,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00581,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00581,Store 00581,Wholesale,West-Z2-A2
+West,West-Z2,LOC00582,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00582,Store 00582,Wholesale,West-Z2-A2
+West,West-Z2,LOC00583,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00583,Store 00583,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00584,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00584,Store 00584,Wholesale,West-Z2-A2
+West,West-Z2,LOC00585,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00585,Store 00585,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00586,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00586,Store 00586,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00587,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00587,Store 00587,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00588,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00588,Store 00588,Wholesale,West-Z2-A2
+West,West-Z2,LOC00589,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00589,Store 00589,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00590,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00590,Store 00590,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00591,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00591,Store 00591,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00592,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00592,Store 00592,General Trade,West-Z2-A2
+West,West-Z2,LOC00593,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00593,Store 00593,Wholesale,West-Z2-A2
+West,West-Z2,LOC00594,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00594,Store 00594,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00595,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00595,Store 00595,Wholesale,West-Z2-A2
+West,West-Z2,LOC00596,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00596,Store 00596,Wholesale,West-Z2-A2
+West,West-Z2,LOC00597,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0044,Rep 0044,OUT00597,Store 00597,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00598,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00598,Store 00598,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00599,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0043,Rep 0043,OUT00599,Store 00599,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00600,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,SR0045,Rep 0045,OUT00600,Store 00600,Wholesale,West-Z2-A2
+West,West-Z2,LOC00601,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00601,Store 00601,Wholesale,West-Z2-A2
+West,West-Z2,LOC00602,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00602,Store 00602,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00603,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00603,Store 00603,General Trade,West-Z2-A2
+West,West-Z2,LOC00604,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00604,Store 00604,General Trade,West-Z2-A2
+West,West-Z2,LOC00605,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00605,Store 00605,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00606,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00606,Store 00606,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00607,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00607,Store 00607,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00608,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00608,Store 00608,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00609,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00609,Store 00609,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00610,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00610,Store 00610,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00611,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00611,Store 00611,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00612,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00612,Store 00612,General Trade,West-Z2-A2
+West,West-Z2,LOC00613,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00613,Store 00613,Wholesale,West-Z2-A2
+West,West-Z2,LOC00614,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00614,Store 00614,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00615,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00615,Store 00615,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00616,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00616,Store 00616,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00617,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00617,Store 00617,General Trade,West-Z2-A2
+West,West-Z2,LOC00618,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00618,Store 00618,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00619,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00619,Store 00619,General Trade,West-Z2-A2
+West,West-Z2,LOC00620,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00620,Store 00620,General Trade,West-Z2-A2
+West,West-Z2,LOC00621,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00621,Store 00621,Wholesale,West-Z2-A2
+West,West-Z2,LOC00622,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00622,Store 00622,Wholesale,West-Z2-A2
+West,West-Z2,LOC00623,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00623,Store 00623,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00624,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00624,Store 00624,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00625,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00625,Store 00625,Wholesale,West-Z2-A2
+West,West-Z2,LOC00626,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00626,Store 00626,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00627,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00627,Store 00627,General Trade,West-Z2-A2
+West,West-Z2,LOC00628,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00628,Store 00628,General Trade,West-Z2-A2
+West,West-Z2,LOC00629,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00629,Store 00629,Wholesale,West-Z2-A2
+West,West-Z2,LOC00630,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00630,Store 00630,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00631,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00631,Store 00631,General Trade,West-Z2-A2
+West,West-Z2,LOC00632,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00632,Store 00632,Wholesale,West-Z2-A2
+West,West-Z2,LOC00633,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00633,Store 00633,Wholesale,West-Z2-A2
+West,West-Z2,LOC00634,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00634,Store 00634,General Trade,West-Z2-A2
+West,West-Z2,LOC00635,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00635,Store 00635,Modern Trade,West-Z2-A2
+West,West-Z2,LOC00636,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0048,Rep 0048,OUT00636,Store 00636,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00637,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00637,Store 00637,Wholesale,West-Z2-A2
+West,West-Z2,LOC00638,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0046,Rep 0046,OUT00638,Store 00638,General Trade,West-Z2-A2
+West,West-Z2,LOC00639,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00639,Store 00639,Pharmacy,West-Z2-A2
+West,West-Z2,LOC00640,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,SR0047,Rep 0047,OUT00640,Store 00640,Modern Trade,West-Z2-A2

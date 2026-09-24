@@ -1,0 +1,17 @@
+Region,Zone,Location,Beat Type,DB Code,DB Name,Area
+North,North-Z1,North-Z1-A1,Rural,DB001,NorthStar Distributor 001,North-Z1-A1
+North,North-Z1,North-Z1-A2,Urban,DB002,NorthStar Distributor 002,North-Z1-A2
+North,North-Z2,North-Z2-A2,Rural,DB003,NorthStar Distributor 003,North-Z2-A2
+North,North-Z2,North-Z2-A1,Rural,DB004,NorthStar Distributor 004,North-Z2-A1
+South,South-Z1,South-Z1-A1,Urban,DB005,NorthStar Distributor 005,South-Z1-A1
+South,South-Z1,South-Z1-A2,Rural,DB006,NorthStar Distributor 006,South-Z1-A2
+South,South-Z2,South-Z2-A3,Rural,DB007,NorthStar Distributor 007,South-Z2-A3
+South,South-Z2,South-Z2-A3,Rural,DB008,NorthStar Distributor 008,South-Z2-A3
+East,East-Z1,East-Z1-A2,Urban,DB009,NorthStar Distributor 009,East-Z1-A2
+East,East-Z1,East-Z1-A3,Urban,DB010,NorthStar Distributor 010,East-Z1-A3
+East,East-Z2,East-Z2-A2,Urban,DB011,NorthStar Distributor 011,East-Z2-A2
+East,East-Z2,East-Z2-A1,Rural,DB012,NorthStar Distributor 012,East-Z2-A1
+West,West-Z1,West-Z1-A3,Rural,DB013,NorthStar Distributor 013,West-Z1-A3
+West,West-Z1,West-Z1-A2,Rural,DB014,NorthStar Distributor 014,West-Z1-A2
+West,West-Z2,West-Z2-A2,Urban,DB015,NorthStar Distributor 015,West-Z2-A2
+West,West-Z2,West-Z2-A2,Urban,DB016,NorthStar Distributor 016,West-Z2-A2
